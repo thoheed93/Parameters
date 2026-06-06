@@ -1,0 +1,5 @@
+def love_stages(Hub, Uns, Ishq, Aqeedath, Ibadath, Junoon, Mauth):
+    print(f"Hub: {Hub}, Uns: {Uns}, Ishq: {Ishq}, Aqeedath: {Aqeedath}, Ibadath: {Ibadath}, Junoon: {Junoon}, Mauth: {Mauth}")
+    return f"{Hub} it means Attracion, {Uns} it means Affection, {Ishq} it means Love, {Aqeedath} it means Devotion, {Ibadath} it means Worship, {Junoon} it means Madness, {Mauth} it means Death"
+love_stages(str(input("Enter Hub: ")), str(input("Enter Uns: ")), str(input("Enter Ishq: ")), str(input("Enter Aqeedath: ")), str(input("Enter Ibadath: ")), str(input("Enter Junoon: ")), str(input("Enter Mauth: ")))
+print(love_stages(str(input("Enter Hub: ")), str(input("Enter Uns: ")), str(input("Enter Ishq: ")), str(input("Enter Aqeedath: ")), str(input("Enter Ibadath: ")), str(input("Enter Junoon: ")), str(input("Enter Mauth: "))))
